@@ -17,6 +17,8 @@ End-to-end fraud-risk analytics on the [IEEE-CIS Fraud Detection dataset](https:
 
 [**Explore the published dashboard**](https://fraud-project-web.vercel.app) · [**Read the documentation**](docs/README.md) · [**Kaggle notebooks**](notebooks/README.md) · [**View release evidence and blockers**](docs/RELEASE_STATUS.md)
 
+**[Case study](https://senanur-cetin.vercel.app/projects/fraud-risk-intelligence)** by [Senanur Çetin](https://senanur-cetin.vercel.app/): how the model was validated and what the scores mean.
+
 ![NEXUS Risk Intelligence executive overview in the official dark theme](docs/assets/nexus_fraud_desktop_20261105.jpg)
 
 *Chromium capture of the [public Executive Fraud Overview](https://fraud-project-web.vercel.app/) on 5 November 2026 at 1600 × 1250. The dashboard displays the 10 September historical IEEE-CIS snapshot.*
