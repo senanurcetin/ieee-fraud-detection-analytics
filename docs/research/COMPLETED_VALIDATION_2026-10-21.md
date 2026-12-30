@@ -41,6 +41,8 @@ At the top 5% review capacity: 5,906 records, 2,139 fraud labels, precision **36
 
 ![Executed reliability and development-window evidence](../assets/published_model_calibration_20261021.png)
 
+The chart was redrawn on 2026-12-30 with the notebook's plotting code and the recorded values in [published-model-calibration.json](../../webapp/research/published-model-calibration.json). Only the brand name in its title changed.
+
 The public `/research` page and `/api/research/calibration` expose the new version's aggregate evidence and separate `risk_score` / `calibrated_fraud_probability` definitions. Its mapping must never be applied to historical v2 dashboard scores. No transaction-scoring API or automatic payment decisions are introduced. Raw records, fitted model binaries and credentials are not redistributed.
 
 ## Reproduce the science
