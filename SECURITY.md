@@ -21,6 +21,17 @@ If a service-account key was pasted into chat, committed or otherwise shared out
 
 The standard [CI](.github/workflows/ci.yml) runs Ruff, Pytest, compilation, `pip-audit` for both `requirements.txt` and `requirements-dev.txt`, and dbt parse. The workflow **does not ignore a vulnerability advisory by default**. Do not add an audit exception without documenting the advisory, impact, owner and expiry.
 
+### Temporary audit exceptions
+
+Neither advisory had a fixed release on 30 December 2026. CI ignores exactly these two identifiers, and only for `requirements.txt`. The audit step stops ignoring them after the expiry date, so CI fails again if they are still open.
+
+| Advisory | Package | Impact here | Owner | Expires |
+| --- | --- | --- | --- | --- |
+| CVE-2026-92786 (GHSA-fhjh-xqqj-cjf5) | `lightgbm` 4.6.0; 4.7.0 is also affected | A crafted text model file can write outside memory during SHAP prediction. The Python code in this repository trains its models and does not load LightGBM model files. | @senanurcetin | 30 January 2027 |
+| CVE-2026-137940 (GHSA-rr9w-vmjp-9cg9) | `pillow` 13.0.0, installed through `matplotlib` | An `ImageMath` integer division or modulo by -1 on a crafted image can crash the process. This repository does not use `ImageMath`. | @senanurcetin | 30 January 2027 |
+
+The web application installs `webapp/requirements.txt`, which contains neither package. Do not load LightGBM model files from outside this project while the first exception is open. When a fixed release is available, update the package and remove its row here and its flag in CI.
+
 The [Docker local demo](docs/F08_LOCAL_RELEASE.md) runs without root privileges or warehouse credentials. The [public release gate](docs/PUBLIC_RELEASE_ATTESTATION.md) checks exact commit identity and is designed to fail on missing/protected HTTPS evidence; never weaken production authentication just to make a test green.
 
 ## Reporting a vulnerability

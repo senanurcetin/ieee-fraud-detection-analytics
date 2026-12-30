@@ -44,7 +44,12 @@ jobs:
 
       - name: Dependency audit (runtime and development)
         run: |
-          pip-audit -r requirements.txt
+          # Temporary exceptions, documented in SECURITY.md. They stop applying after 2027-01-30.
+          ignored=()
+          if [[ "$(date -u +%F)" < "2027-01-31" ]]; then
+            ignored=(--ignore-vuln CVE-2026-92786 --ignore-vuln CVE-2026-137940)
+          fi
+          pip-audit -r requirements.txt "${ignored[@]}"
           pip-audit -r requirements-dev.txt
 
   dbt-duckdb:
