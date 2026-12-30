@@ -2,7 +2,7 @@
 
 ## Supported scope
 
-The repository includes the nine-page NEXUS fraud report and a secondary
+The repository includes the nine-page NEXUSENA fraud report and a secondary
 Decision Studio. The Decision Studio previously had static files but no
 FastAPI route. This patch registers a working `GET /studio` route and links to
 it from the main dashboard's header.

@@ -1,4 +1,4 @@
-# NEXUS Fraud Analytics — Web Application
+# NEXUSENA Fraud Analytics — Web Application
 
 > **Historical research dashboard.** This FastAPI app serves committed IEEE-CIS reporting snapshots; the public visitor path does **not** query live BigQuery. Model scores are uncalibrated rankings. For dataset and release limitations see [documentation](../docs/README.md) and [release status](../docs/RELEASE_STATUS.md).
 
@@ -8,7 +8,7 @@
 
 | Route | Content |
 |---|---|
-| `/` | Nine-page NEXUS analytics report, filter-linked visuals and threshold policy exploration |
+| `/` | Nine-page NEXUSENA analytics report, filter-linked visuals and threshold policy exploration |
 | `/studio` | Historical Decision Studio with bounded, read-only case sample and keyboard-accessible review |
 | `/api/dashboard` | Public committed reporting snapshot |
 | `/api/evidence-status` | Source date, 24-table/27-group reference and explicit data/model limitations |
@@ -69,4 +69,4 @@ GitHub Actions also runs [real three-engine browser tests](../.github/workflows/
 
 Deploy only through the established, authorized Vercel release process, respecting Hobby quota and preview protection. Require [public commit/HTTP attestation](../docs/PUBLIC_RELEASE_ATTESTATION.md) for the actual production URL. **Do not** set broad cloud credentials merely to serve the committed historical demo, and never put access tokens in frontend code or issues.
 
-The older [14 October 2026 readiness audit](../docs/archive/nexus_fraud_release_readiness_2026-10-14.md) is retained as an historical record, not a current production approval.
+The older [14 October 2026 readiness audit](../docs/archive/nexusena_fraud_release_readiness_2026-10-14.md) is retained as an historical record, not a current production approval.

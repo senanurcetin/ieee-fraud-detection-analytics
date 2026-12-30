@@ -1,4 +1,4 @@
-/* NEXUS Studio / Fraud Executive Workspace
+/* NEXUSENA Studio / Fraud Executive Workspace
    A new product composition, not a reskin of the inherited report grid. */
 .studio-screen{--studio-ink:#eaf4ff;--studio-sub:#acc2da;--studio-line:rgba(133,183,235,.23);display:grid;gap:23px;min-width:0}
 .studio-screen .studio-command{position:relative;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(230px,.78fr);min-height:278px;gap:34px;align-items:center;overflow:hidden;padding:clamp(25px,3.3vw,52px);border:1px solid rgba(108,164,224,.33);border-radius:20px;background:radial-gradient(ellipse at 85% 12%,rgba(87,135,224,.26),transparent 52%),linear-gradient(135deg,#143759 0%,#09213b 64%,#101c3c 100%);box-shadow:0 25px 45px rgba(1,8,24,.19),inset 0 1px rgba(234,245,255,.08)}
@@ -86,8 +86,8 @@
 @media(prefers-reduced-motion:reduce){.studio-screen *{transition:none!important}}
 
 /* A first-class workspace replaces the inherited duplicate report heading. */
-body.nexus-studio-overview .canvas-head {display:none}
-body.nexus-studio-overview .report-canvas {padding-top:clamp(16px,1.5vw,26px)}
+body.nexusena-studio-overview .canvas-head {display:none}
+body.nexusena-studio-overview .report-canvas {padding-top:clamp(16px,1.5vw,26px)}
 @media(min-width:1220px) and (max-width:1480px){
  .studio-overview-analysis{grid-template-columns:minmax(0,1.19fr) minmax(0,.87fr);gap:13px}
  .studio-overview-companion .risk-band-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -96,8 +96,8 @@ body.nexus-studio-overview .report-canvas {padding-top:clamp(16px,1.5vw,26px)}
 }
 
 /* A second page archetype: investigative time series, not a smaller executive grid. */
-body.nexus-studio-trend .canvas-head{display:none}
-body.nexus-studio-trend .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
+body.nexusena-studio-trend .canvas-head{display:none}
+body.nexusena-studio-trend .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
 .studio-trend-brief{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(230px,.68fr);gap:29px;align-items:center;padding:clamp(25px,3vw,46px);border:1px solid #35547c;border-radius:18px;background:linear-gradient(115deg,#102f50,#0a2341 70%,#111d3b)}
 .studio-trend-kicker{font-size:10px;font-weight:790;letter-spacing:.16em;color:#a6c8f2}
 .studio-trend-brief h3{font-size:clamp(33px,3.5vw,53px);font-weight:750;line-height:1.03;letter-spacing:-.055em;color:#f5faff;margin:18px 0 13px}
@@ -121,8 +121,8 @@ body.nexus-studio-trend .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
 @media(max-width:520px){.studio-trend-brief{padding:21px 16px}.studio-trend-metrics{grid-template-columns:1fr}.studio-trend-brief h3{font-size:33px}}
 
 /* Value intelligence + identity intelligence: independent workspace architectures. */
-body.nexus-studio-amount .canvas-head,body.nexus-studio-customer .canvas-head{display:none}
-body.nexus-studio-amount .report-canvas,body.nexus-studio-customer .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
+body.nexusena-studio-amount .canvas-head,body.nexusena-studio-customer .canvas-head{display:none}
+body.nexusena-studio-amount .report-canvas,body.nexusena-studio-customer .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
 .studio-domain-hero{min-height:265px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,.67fr);align-items:center;gap:23px;border:1px solid #3b5b85;border-radius:18px;padding:clamp(25px,3vw,47px);background:radial-gradient(ellipse at 84% 16%,rgba(74,114,211,.25),transparent 53%),linear-gradient(119deg,#112e52,#09213b 66%,#182044)}
 .studio-domain-eyebrow{color:#9ac6fb;font-size:10px;font-weight:800;letter-spacing:.17em}
 .studio-domain-hero h3{margin:22px 0 14px;color:#f5f9ff;font-size:clamp(30px,3.2vw,52px);line-height:1.04;letter-spacing:-.055em;font-weight:755}
@@ -170,8 +170,8 @@ body.nexus-studio-amount .report-canvas,body.nexus-studio-customer .report-canva
 }
 
 /* Model governance is a control-room archetype: decision input above diagnostic evidence. */
-body.nexus-studio-model .canvas-head{display:none}
-body.nexus-studio-model .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
+body.nexusena-studio-model .canvas-head{display:none}
+body.nexusena-studio-model .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
 .model-hero{background:radial-gradient(ellipse at 88% 5%,rgba(141,113,223,.23),transparent 52%),linear-gradient(119deg,#102e52,#0a213c 65%,#221f4d)}
 .model-hero .studio-domain-hero h3 em{color:#b5adff}
 .studio-model-control{display:grid;gap:13px}
@@ -197,15 +197,15 @@ body.nexus-studio-model .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
  .studio-model-simulator #threshold-summary .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-/* Remaining four distinct NEXUS workspaces: proxy, behavior, model drivers, decisions. */
-body.nexus-studio-proxy .canvas-head,
-body.nexus-studio-behavior .canvas-head,
-body.nexus-studio-features .canvas-head,
-body.nexus-studio-insights .canvas-head{display:none}
-body.nexus-studio-proxy .report-canvas,
-body.nexus-studio-behavior .report-canvas,
-body.nexus-studio-features .report-canvas,
-body.nexus-studio-insights .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
+/* Remaining four distinct NEXUSENA workspaces: proxy, behavior, model drivers, decisions. */
+body.nexusena-studio-proxy .canvas-head,
+body.nexusena-studio-behavior .canvas-head,
+body.nexusena-studio-features .canvas-head,
+body.nexusena-studio-insights .canvas-head{display:none}
+body.nexusena-studio-proxy .report-canvas,
+body.nexusena-studio-behavior .report-canvas,
+body.nexusena-studio-features .report-canvas,
+body.nexusena-studio-insights .report-canvas{padding-top:clamp(16px,1.5vw,26px)}
 .studio-proxy-hero{background:radial-gradient(ellipse at 84% 5%,rgba(81,143,208,.21),transparent 54%),linear-gradient(117deg,#102d4c,#0d2642 67%,#112d48)}
 .studio-proxy-hero h3 em{color:#a4c7ee}
 .studio-proxy-compare{display:grid;grid-template-columns:minmax(0,.79fr) minmax(0,1.21fr);gap:16px}
@@ -269,7 +269,7 @@ body.light .studio-model-disclosure{color:#47627e}
  .studio-domain-hero h3,.studio-command h3,.studio-trend-brief h3{color:#f5faff}
 }
 
-/* NEXUS continuous chart canvas
+/* NEXUSENA continuous chart canvas
    Replace floating white report tiles with integrated dark analytical workspaces.
    Never change chart data, axis baselines or the semantic colour of the metrics. */
 body:not(.light) .report-canvas {
@@ -454,8 +454,8 @@ body:not(.light) .report-canvas .empty {background:#102c47;color:#a9c1df;border-
 }
 
 /* Drill investigation architecture — one evidence sequence, not four unrelated tiles. */
-body.nexus-studio-drill .canvas-head{display:none}
-body.nexus-studio-drill .report-canvas{padding-top:clamp(16px,2vw,29px)}
+body.nexusena-studio-drill .canvas-head{display:none}
+body.nexusena-studio-drill .report-canvas{padding-top:clamp(16px,2vw,29px)}
 .studio-drill-toolbar{
  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 17px;
  padding:4px 0;color:#9bc3ed;font-size:10px;font-weight:790;letter-spacing:.14em
@@ -597,7 +597,7 @@ body:not(.light) .report-canvas .risk-band-volume i {background:#8eaed8}
   .studio-drill-evidence-grid .visual-body{min-height:100px!important}
 }
 
-/* NEXUS legibility audit | 2026-10-14.
+/* NEXUSENA legibility audit | 2026-10-14.
    Numerical evidence has NO white stroke halo or optical glow.
    Preserve the analyst's ability to read values at native scale. */
 .report-canvas svg text,

@@ -74,7 +74,7 @@ def test_container_is_non_root_snapshot_only_and_loopback_exposed() -> None:
     ignore = (ROOT / ".dockerignore").read_text(encoding="utf-8")
     runtime_requirements = (ROOT / "webapp/requirements.txt").read_text(encoding="utf-8")
     assert "python:3.11-slim-bookworm" in dockerfile
-    assert "USER nexus" in dockerfile
+    assert "USER nexusena" in dockerfile
     assert "COPY webapp/ ./webapp/" in dockerfile
     assert "COPY src/" not in dockerfile
     assert "COPY . ." not in dockerfile

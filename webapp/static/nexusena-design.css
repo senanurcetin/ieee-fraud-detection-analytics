@@ -1,4 +1,4 @@
-/* NEXUS / Fraud Analytics portfolio system.
+/* NEXUSENA / Fraud Analytics portfolio system.
    Retain accessible light report canvas and all genuine interactive BI marks. */
 :root {
   --bg: #071829;
@@ -26,18 +26,18 @@ body {
   border-radius: 11px;
   box-shadow: 0 0 0 4px rgba(78,168,255,.075);
 }
-.brand .nexus-fraud-kicker {
+.brand .nexusena-fraud-kicker {
   display: block;
   color: #8ec8ff;
   font-size: 9px;
   font-weight: 850;
-  letter-spacing: .14em;
+  letter-spacing: .03em;
   white-space: nowrap;
   margin-bottom: 4px;
 }
 .brand-mark .brand-symbol { display: block; width: 36px; height: 36px; object-fit: contain; flex-shrink: 0; }
 .brand strong { color: #f4f8ff; font-size: 14px; font-weight: 780; letter-spacing: -.02em; }
-.brand span:not(.nexus-fraud-kicker) { color: #acc5e5; }
+.brand span:not(.nexusena-fraud-kicker) { color: #acc5e5; }
 .nav-btn { border-radius: 9px; color: #a9c3e1; }
 .nav-btn:hover { color: #f4f8ff; background: rgba(78,168,255,.11); }
 .nav-btn[aria-current="page"], .nav-btn.active, .nav-btn[aria-selected="true"] {
@@ -53,7 +53,7 @@ body {
   background: linear-gradient(106deg, #102f4e, #0a213a 65%, #0a1c34);
   box-shadow: 0 14px 30px rgba(0,6,20,.18);
 }
-.nexus-fraud-eyebrow {
+.nexusena-fraud-eyebrow {
   color: #8ec8ff;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -97,8 +97,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 }
 @media (max-width: 680px) {
   .topbar { padding: 16px; }
-  .nexus-fraud-eyebrow { font-size: 9px; }
-  .brand .nexus-fraud-kicker { font-size: 9px; }
+  .nexusena-fraud-eyebrow { font-size: 9px; }
+  .brand .nexusena-fraud-kicker { font-size: 9px; }
   .report-canvas { margin: 0 7px; padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -109,7 +109,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
   .report-canvas { box-shadow: none; }
 }
 
-/* NEXUS visual detail: navigation, analytics affordances, dense table legibility. */
+/* NEXUSENA visual detail: navigation, analytics affordances, dense table legibility. */
 .sidebar .nav-btn[aria-current="page"] {
   border-color:rgba(78,168,255,.48);
   box-shadow:inset 3px 0 #4ea8ff,0 7px 18px rgba(3,16,34,.22);
@@ -131,7 +131,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 }
 
 /* A real light-mode control exists in the BI report. Preserve that preference
-   instead of leaving nearly-black text on NEXUS's forced dark background. */
+   instead of leaving nearly-black text on NEXUSENA's forced dark background. */
 body.light { background:#edf2f7; color:#111827; }
 body.light .sidebar {
   background:linear-gradient(180deg,#ffffff 0%,#f0f6fc 100%);
@@ -140,8 +140,8 @@ body.light .sidebar {
 }
 body.light .brand { border-bottom-color:#d7e3ee; }
 body.light .brand strong { color:#123351; }
-body.light .brand .nexus-fraud-kicker { color:#1263a7; }
-body.light .brand span:not(.nexus-fraud-kicker) { color:#516d89; }
+body.light .brand .nexusena-fraud-kicker { color:#1263a7; }
+body.light .brand span:not(.nexusena-fraud-kicker) { color:#516d89; }
 body.light .nav-btn { color:#405a77; }
 body.light .nav-btn:hover { color:#123351; background:#e4f0fb; }
 body.light .nav-btn.active, body.light .nav-btn[aria-current="page"] {
@@ -158,7 +158,7 @@ body.light .topbar {
 }
 body.light .topbar h1 { color:#123351; }
 body.light .topbar p { color:#405f7d; }
-body.light .nexus-fraud-eyebrow { color:#1263a7; }
+body.light .nexusena-fraud-eyebrow { color:#1263a7; }
 body.light .pill { color:#405f7d; background:#f3f8ff; border-color:#c9ddeb; }
 body.light .pill.live { color:#176044; background:#e1f7ec; border-color:#aad9c0; }
 body.light .report-canvas { box-shadow:0 14px 32px rgba(25,62,110,.09); }
@@ -167,15 +167,15 @@ body.light .report-canvas { box-shadow:0 14px 32px rgba(25,62,110,.09); }
 }
 
 /* A visual connection badge must never call an unavailable report "LIVE". */
-.nexus-backend-status { display:inline-flex;align-items:center;gap:7px;font-weight:760;letter-spacing:.035em; }
-.nexus-backend-status::before { content:"";width:7px;height:7px;border-radius:50%;background:#9fb5ca; }
-.nexus-backend-status[data-state="connected"] { border-color:rgba(67,201,157,.44);color:#8de7c0;background:rgba(35,108,86,.15); }
-.nexus-backend-status[data-state="connected"]::before { background:#43c99d; }
-.nexus-backend-status[data-state="unavailable"] { border-color:rgba(246,185,95,.44);color:#f9ce8d;background:rgba(133,95,41,.14); }
-.nexus-backend-status[data-state="unavailable"]::before { background:#f6b95f; }
-body.light .nexus-backend-status[data-state="connected"] { color:#176044;background:#dff6eb;border-color:#a2d9c1; }
-body.light .nexus-backend-status[data-state="unavailable"] { color:#8c5418;background:#fff2d9;border-color:#e4c18a; }
-body.light .nexus-backend-status[data-state="connecting"] { color:#405f7d;background:#e8f3ff;border-color:#b5d4ef; }
+.nexusena-backend-status { display:inline-flex;align-items:center;gap:7px;font-weight:760;letter-spacing:.035em; }
+.nexusena-backend-status::before { content:"";width:7px;height:7px;border-radius:50%;background:#9fb5ca; }
+.nexusena-backend-status[data-state="connected"] { border-color:rgba(67,201,157,.44);color:#8de7c0;background:rgba(35,108,86,.15); }
+.nexusena-backend-status[data-state="connected"]::before { background:#43c99d; }
+.nexusena-backend-status[data-state="unavailable"] { border-color:rgba(246,185,95,.44);color:#f9ce8d;background:rgba(133,95,41,.14); }
+.nexusena-backend-status[data-state="unavailable"]::before { background:#f6b95f; }
+body.light .nexusena-backend-status[data-state="connected"] { color:#176044;background:#dff6eb;border-color:#a2d9c1; }
+body.light .nexusena-backend-status[data-state="unavailable"] { color:#8c5418;background:#fff2d9;border-color:#e4c18a; }
+body.light .nexusena-backend-status[data-state="connecting"] { color:#405f7d;background:#e8f3ff;border-color:#b5d4ef; }
 
 /* Nine-page BI navigation becomes a scrollable horizontal report index on
    narrow screens, leaving the actual dashboard above the fold. */
@@ -245,17 +245,17 @@ body:not(.light) .state.state-error {
 
 /* A failed backend has a keyboard-accessible recovery action, not a dead-end
    dashboard. Retried requests must not be misrepresented as a live source. */
-.nexus-retry-data {
+.nexusena-retry-data {
   display:inline-flex;align-items:center;justify-content:center;
   border:1px solid #4384bf;border-radius:9px;background:#155184;
   color:#f2f8ff;padding:10px 15px;margin:0 0 16px;
   min-height:42px;font-size:.78rem;font-weight:750;cursor:pointer;
 }
-.nexus-retry-data:hover { background:#1b69a8; }
-.nexus-retry-data:focus-visible { outline:2px solid #83c7ff;outline-offset:3px; }
-.nexus-retry-data[hidden] { display:none!important; }
-body.light .nexus-retry-data { background:#dcefff;color:#12486e;border-color:#8fbee4; }
-body.light .nexus-retry-data:hover { background:#cae5ff; }
+.nexusena-retry-data:hover { background:#1b69a8; }
+.nexusena-retry-data:focus-visible { outline:2px solid #83c7ff;outline-offset:3px; }
+.nexusena-retry-data[hidden] { display:none!important; }
+body.light .nexusena-retry-data { background:#dcefff;color:#12486e;border-color:#8fbee4; }
+body.light .nexusena-retry-data:hover { background:#cae5ff; }
 
 /* Editorial chart system: consistent comparison marks rather than rainbow bars.
    Blue indicates the largest displayed magnitude, not an inferred risk label.
@@ -425,7 +425,7 @@ body.light .nexus-retry-data:hover { background:#cae5ff; }
   .report-canvas .executive-bar-row { transition: none; }
 }
 
-/* NEXUS / ATELIER — editorial enterprise risk intelligence, v2.
+/* NEXUSENA / ATELIER — editorial enterprise risk intelligence, v2.
    One visual system across all nine report views; data and interaction are untouched. */
 :root {
   --atelier-ink: #f3f6fd;
@@ -931,7 +931,7 @@ body.light .supporting-visuals summary span {color:#637d96;}
 }
 
 /* Numbered analytical workspaces make navigation scannable at a glance. */
-.sidebar .nav {counter-reset:nexus-workspace;}
+.sidebar .nav {counter-reset:nexusena-workspace;}
 .sidebar .nav::before {
   content:"ANALYSIS WORKSPACES  /  09";
   color:#769fc7;
@@ -940,9 +940,9 @@ body.light .supporting-visuals summary span {color:#637d96;}
   font-weight:790;
   margin:0 0 8px 13px;
 }
-.sidebar .nav-btn {counter-increment:nexus-workspace;padding-left:43px;}
+.sidebar .nav-btn {counter-increment:nexusena-workspace;padding-left:43px;}
 .sidebar .nav-btn::before {
-  content:counter(nexus-workspace,decimal-leading-zero);
+  content:counter(nexusena-workspace,decimal-leading-zero);
   position:absolute;top:15px;left:12px;
   font-size:10px;font-weight:760;
   font-variant-numeric:tabular-nums;

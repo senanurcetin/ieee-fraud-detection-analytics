@@ -90,16 +90,16 @@ def test_source_status_api_reports_absent_snapshot_without_warehouse_fallback(
     assert result.json()["source_as_of"] is None
 
 
-def test_both_nexus_views_render_source_age_and_model_limitations() -> None:
+def test_both_nexusena_views_render_source_age_and_model_limitations() -> None:
     report = (ROOT / "webapp/static/index.html").read_text(encoding="utf-8")
     studio = (ROOT / "webapp/static/decision-studio.html").read_text(encoding="utf-8")
     js = (ROOT / "webapp/static/risk-decision-studio.js").read_text(encoding="utf-8")
-    css = (ROOT / "webapp/static/nexus-evidence.css").read_text(encoding="utf-8")
+    css = (ROOT / "webapp/static/nexusena-evidence.css").read_text(encoding="utf-8")
     assert "/api/evidence-status" in report and "/api/evidence-status" in js
-    assert 'id="nexus-evidence-context"' in report
-    assert 'id="nexus-evidence-time"' in report
-    assert 'id="nexus-evidence-parity"' in report
-    assert 'id="nexus-evidence-model"' in report
+    assert 'id="nexusena-evidence-context"' in report
+    assert 'id="nexusena-evidence-time"' in report
+    assert 'id="nexusena-evidence-parity"' in report
+    assert 'id="nexusena-evidence-model"' in report
     assert 'id="studio-evidence-source"' in studio
     assert "Uncalibrated ranking" in report
     assert "BigQuery parity unverified" in js

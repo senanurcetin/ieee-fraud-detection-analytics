@@ -72,7 +72,7 @@ def test_standalone_notebook_matches_reviewed_implementation():
     embedded = ast.parse("".join(notebook["cells"][1]["source"]))
     embedded.body = embedded.body[1:]  # source digest constant precedes exact implementation
     assert ast.dump(expected) == ast.dump(embedded)
-    assert notebook["metadata"]["nexus"]["implementation_sha256"] == hashlib.sha256(source.encode()).hexdigest()
+    assert notebook["metadata"]["nexusena"]["implementation_sha256"] == hashlib.sha256(source.encode()).hexdigest()
     for cell in notebook["cells"]:
         if cell["cell_type"] == "code":
             compile("".join(cell["source"]), "calibration-notebook-cell", "exec")

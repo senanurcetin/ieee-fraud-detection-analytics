@@ -22,7 +22,7 @@ def test_notebook_embeds_the_reviewed_comparison_implementation() -> None:
     assert ast.dump(ast.parse(embedded)) == ast.dump(expected)
     for index, source in enumerate(code):
         compile(source, f"notebook-cell-{index}", "exec")
-    assert notebook["metadata"]["nexus"]["study_source_sha256"] == hashlib.sha256(script.encode()).hexdigest()
+    assert notebook["metadata"]["nexusena"]["study_source_sha256"] == hashlib.sha256(script.encode()).hexdigest()
 
 
 def test_publication_uses_competition_data_and_cpu_without_embedded_credentials() -> None:

@@ -15,7 +15,7 @@ python -m pip install -r requirements.txt -r requirements-dev.txt
 ruff check .
 pytest
 python -m compileall webapp
-pip-audit -r requirements.txt
+pip-audit -r requirements.txt  # temporary exceptions: see SECURITY.md
 pip-audit -r requirements-dev.txt
 dbt deps --project-dir .
 dbt parse --project-dir . --profiles-dir config/dbt --profile ieee_fraud_detection --target dev

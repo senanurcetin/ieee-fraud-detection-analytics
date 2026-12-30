@@ -1,5 +1,5 @@
-/* NEXUS Decision Studio · a standalone design language.
-   Neither the legacy bento template nor nexus-analysis-workspace.css is loaded. */
+/* NEXUSENA Decision Studio · a standalone design language.
+   Neither the legacy bento template nor nexusena-analysis-workspace.css is loaded. */
 :root{font-family:Inter,"Segoe UI",system-ui,sans-serif;color:#192945;background:#eaeff5;font-synthesis:none}
 *{box-sizing:border-box}body{margin:0;min-width:320px}button,a{font:inherit}
 button{cursor:pointer}a{text-decoration:none;color:inherit}

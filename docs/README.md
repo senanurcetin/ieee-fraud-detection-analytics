@@ -20,7 +20,7 @@ The dashboard serves historical aggregates built 10 September 2026. Its public m
 | [Analytical hypotheses](analysis_hypotheses.md) | Exploratory questions and observed segment patterns |
 | [Business scenarios](banking_business_impact.md) | Explicit hypothetical costs and review capacity |
 | [Analysis coverage](professional_analysis_coverage.md) | Questions mapped to dashboard evidence |
-| [NEXUS identity](BRAND_IDENTITY.md) | Official Drive source and immutable artwork hashes |
+| [NEXUSENA identity](BRAND_IDENTITY.md) | Official Drive source and immutable artwork hashes |
 
 ## Research and operations
 

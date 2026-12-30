@@ -1,4 +1,4 @@
-"""Official owner-provided NEXUS SVG identity appears consistently in the live UI.
+"""Official owner-provided NEXUSENA SVG identity appears consistently in the live UI.
 
 The artwork was verified byte-for-byte against the approved private Drive pack.
 No browser/network access or SVG alterations are required in this test.
@@ -17,10 +17,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 app = importlib.import_module("webapp.main").app
 SHA256 = {
-    "docs/assets/nexus-official-midnight.svg": "c31c9df29384ea3d75587a757a7b28386e66e41c1b52ce072887df1cbf00d6bd",
-    "docs/assets/nexus-official-transparent.svg": "143788fc114348b03bcef5285c134d63135bd7dbd908380e973596f743c9f45b",
-    "docs/assets/nexus-official-mark.svg": "62b6f2a3b306b4c969098f92dfb578ef7ca20373b202872782c70ec8e1dd1dbe",
-    "webapp/static/seo/favicon.svg": "62b6f2a3b306b4c969098f92dfb578ef7ca20373b202872782c70ec8e1dd1dbe",
+    "docs/assets/nexusena-official-midnight.svg": "a9484455fdb854977bd62c84a583573f61e5a9875ebc864c95aafe3f662d0317",
+    "docs/assets/nexusena-official-transparent.svg": "8dc9b07958e30bae37672d9e3de22f82b018182e69b0823628e6e6f3fd26c8d8",
+    "docs/assets/nexusena-official-mark.svg": "dee79f9dc80fc41333eba8066dab07dfae54cc97c289e3b48bda812647b6ce77",
+    "webapp/static/seo/favicon.svg": "dee79f9dc80fc41333eba8066dab07dfae54cc97c289e3b48bda812647b6ce77",
 }
 
 
@@ -30,7 +30,7 @@ def test_official_brand_vectors_match_owner_approved_source_bytes() -> None:
         assert hashlib.sha256(svg_bytes).hexdigest() == expected_hash
         root = ET.fromstring(svg_bytes)
         assert root.tag == "{http://www.w3.org/2000/svg}svg"
-    assert (ROOT / "docs/assets/nexus-official-mark.svg").read_bytes() == (
+    assert (ROOT / "docs/assets/nexusena-official-mark.svg").read_bytes() == (
         ROOT / "webapp/static/seo/favicon.svg"
     ).read_bytes()
 
@@ -45,13 +45,13 @@ def test_official_icon_replaces_both_sidebar_letter_placeholders() -> None:
         assert '<img class="brand-symbol" src="/static/seo/favicon.svg"' in html
         assert 'width="36" height="36" alt="" decoding="async"' in html
         assert 'rel="icon" type="image/svg+xml" href="/static/seo/favicon.svg"' in html
-    for style in ("webapp/static/nexus-design.css", "webapp/static/decision-studio.css"):
+    for style in ("webapp/static/nexusena-design.css", "webapp/static/decision-studio.css"):
         css = (ROOT / style).read_text(encoding="utf-8")
         assert ".brand-mark .brand-symbol" in css
         assert "object-fit:contain" in css.replace(" ", "")
 
 
-def test_served_nexus_brand_is_local_and_both_routes_use_it() -> None:
+def test_served_nexusena_brand_is_local_and_both_routes_use_it() -> None:
     client = TestClient(app)
     symbol = client.get("/static/seo/favicon.svg")
     assert symbol.status_code == 200
@@ -66,7 +66,7 @@ def test_served_nexus_brand_is_local_and_both_routes_use_it() -> None:
 def test_readme_uses_approved_midnight_wordmark_and_source_is_documented() -> None:
     landing = (ROOT / "README.md").read_text(encoding="utf-8")
     docs = (ROOT / "docs/BRAND_IDENTITY.md").read_text(encoding="utf-8")
-    assert 'src="docs/assets/nexus-official-midnight.svg"' in landing
-    assert "NEXUS_Identity_2_0" in docs
+    assert 'src="docs/assets/nexusena-official-midnight.svg"' in landing
+    assert "NEXUSENA_Identity_2_0" in docs
     assert "Google Drive" in docs
     assert "not an external Drive hotlink" in docs

@@ -1,4 +1,4 @@
-"""Opt-in real-browser acceptance of the nine-page NEXUS fraud dashboard.
+"""Opt-in real-browser acceptance of the nine-page NEXUSENA fraud dashboard.
 
 This suite does not run in default pytest/CI. Start the *real* FastAPI app with
 a working reporting backend, then set FRAUD_E2E_BASE_URL. Missing report data
@@ -14,7 +14,7 @@ BASE_URL = os.environ.get("FRAUD_E2E_BASE_URL", "").rstrip("/")
 
 
 @unittest.skipUnless(BASE_URL, "set FRAUD_E2E_BASE_URL to a running fraud dashboard")
-class FraudNexusBrowserAcceptance(unittest.TestCase):
+class FraudNexusenaBrowserAcceptance(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         from playwright.sync_api import sync_playwright
@@ -68,7 +68,7 @@ class FraudNexusBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator("#theme-btn").inner_text(), "Dark Mode")
         page.locator("#theme-btn").click()
         self.assertFalse(page.locator("body").evaluate("node => node.classList.contains('light')"))
-        self.screenshot(page, "fraud-nexus-desktop-1440.png")
+        self.screenshot(page, "fraud-nexusena-desktop-1440.png")
         self.assertEqual(errors, [])
 
     def test_mobile_navigation_without_document_overflow(self):
@@ -85,7 +85,7 @@ class FraudNexusBrowserAcceptance(unittest.TestCase):
         self.assertEqual(page.locator('[data-page="model"]').get_attribute("aria-current"), "page")
         self.assertEqual(page.locator("#page-title").inner_text(), "Model Performance Analysis")
         self.assertTrue(page.locator("#report-body").is_visible())
-        self.screenshot(page, "fraud-nexus-mobile-375.png")
+        self.screenshot(page, "fraud-nexusena-mobile-375.png")
         self.assertEqual(errors, [])
 
     def test_global_product_filter_and_reset_use_real_report_data(self):
@@ -215,7 +215,7 @@ class FraudNexusBrowserAcceptance(unittest.TestCase):
         self.assertEqual(errors, [])
 
 
-    def test_dark_nexus_chart_surfaces_and_evidence_drill(self):
+    def test_dark_nexusena_chart_surfaces_and_evidence_drill(self):
         """Overview SVG, risk bands, segment drill and chart drawer stay on dark surfaces."""
         for width, height in ((1440, 900), (375, 812)):
             with self.subTest(viewport=width):

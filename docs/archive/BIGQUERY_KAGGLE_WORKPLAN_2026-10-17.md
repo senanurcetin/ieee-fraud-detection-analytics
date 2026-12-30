@@ -60,8 +60,8 @@ Variables -> New repository variable**, configure:
 ### Previously established GCP identity and exact Fraud repository scope
 
 The owner's earlier WorkinTech federation setup was named pool `nexus-gha`,
-provider `nexus-main`, service account
-`nexus-bq-readonly@workintech-working.iam.gserviceaccount.com`.
+provider `nexusena-main`, service account
+`nexusena-bq-readonly@workintech-working.iam.gserviceaccount.com`.
 These are **historical setup identifiers, not evidence of current live IAM**.
 Obtain the actual numeric Google Cloud project number from the provider
 details; the complete provider variable has form

@@ -1,4 +1,4 @@
-# Snapshot-only NEXUS Fraud dashboard. No Kaggle training, GCP credentials or paid SQL.
+# Snapshot-only NEXUSENA Fraud dashboard. No Kaggle training, GCP credentials or paid SQL.
 FROM python:3.11-slim-bookworm
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -7,12 +7,12 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     WEB_DATA_BACKEND=bigquery
 
 WORKDIR /srv/fraud
-RUN groupadd --system nexus && useradd --system --gid nexus --home-dir /srv/fraud --no-create-home nexus
+RUN groupadd --system nexusena && useradd --system --gid nexusena --home-dir /srv/fraud --no-create-home nexusena
 COPY webapp/requirements.txt ./requirements-web.txt
 RUN python -m pip install --no-cache-dir -r requirements-web.txt
 COPY webapp/ ./webapp/
-RUN chown -R nexus:nexus /srv/fraud
-USER nexus
+RUN chown -R nexusena:nexusena /srv/fraud
+USER nexusena
 
 EXPOSE 8000
 # The historical evidence endpoint never calls BigQuery or external metadata services.
