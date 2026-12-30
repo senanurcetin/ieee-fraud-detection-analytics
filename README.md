@@ -1,6 +1,6 @@
 # IEEE-CIS Fraud Risk Intelligence
 
-<img src="docs/assets/nexus-official-midnight.svg" alt="NEXUS identity" width="180" align="right">
+<img src="docs/assets/nexusena-official-midnight.svg" alt="NEXUSENA identity" width="180" align="right">
 
 End-to-end fraud-risk analytics on the [IEEE-CIS Fraud Detection dataset](https://www.kaggle.com/c/ieee-fraud-detection): a DuckDB → BigQuery/dbt → LightGBM pipeline feeding an interactive FastAPI dashboard.
 
@@ -19,11 +19,11 @@ End-to-end fraud-risk analytics on the [IEEE-CIS Fraud Detection dataset](https:
 
 **[Case study](https://senanur-cetin.vercel.app/projects/fraud-risk-intelligence)** by [Senanur Çetin](https://senanur-cetin.vercel.app/): how the model was validated and what the scores mean.
 
-![NEXUS Risk Intelligence executive overview in the official dark theme](docs/assets/nexus_fraud_desktop_20261105.jpg)
+![NEXUSENA Risk Intelligence executive overview in the official dark theme](docs/assets/nexusena_fraud_desktop_20261230.jpg)
 
-*Chromium capture of the [public Executive Fraud Overview](https://fraud-project-web.vercel.app/) on 5 November 2026 at 1600 × 1250. The dashboard displays the 10 September historical IEEE-CIS snapshot.*
+*Chromium capture of the Executive Fraud Overview from a local build on 30 December 2026 at 1600 × 1250 ([public dashboard](https://fraud-project-web.vercel.app/)). The dashboard displays the 10 September historical IEEE-CIS snapshot.*
 
-[Mobile capture, 390 × 844](docs/assets/nexus_fraud_mobile_20261105.jpg) · [Archived October capture provenance](docs/assets/native_browser_provenance_20261022.json)
+[Mobile capture, 390 × 844](docs/assets/nexusena_fraud_mobile_20261230.jpg) · [Capture provenance](docs/assets/screenshot_provenance_20261230.json) · [Archived October provenance](docs/assets/native_browser_provenance_20261022.json) (its images carry the former NEXUS name and remain in Git history)
 
 ## Quick start — no cloud account required
 
@@ -50,7 +50,7 @@ python -m uvicorn webapp.main:app --host 127.0.0.1 --port 8000
 
 ## Limitations
 
-**An evidence-first, historical fraud analytics project** combining data engineering, time-aware machine-learning evaluation and an interactive NEXUS dashboard. Built on the [IEEE-CIS Fraud Detection dataset](https://www.kaggle.com/c/ieee-fraud-detection); no competition data is redistributed here.
+**An evidence-first, historical fraud analytics project** combining data engineering, time-aware machine-learning evaluation and an interactive NEXUSENA dashboard. Built on the [IEEE-CIS Fraud Detection dataset](https://www.kaggle.com/c/ieee-fraud-detection); no competition data is redistributed here.
 
 **Project status (22 October 2026): Active noncommercial research portfolio; historical validation completed.**
 The [completed validation report](docs/research/COMPLETED_VALIDATION_2026-10-21.md) records all 27 BigQuery public groups reconciled and a full-source, three-window LightGBM500 calibration study. [Explore the separate model research page](https://fraud-project-web.vercel.app/research). The historical dashboard model remains explicitly uncalibrated; new calibrated probabilities belong to a separate version. Playwright remains disabled. See [release evidence and scope](docs/RELEASE_STATUS.md).
@@ -90,7 +90,7 @@ flowchart LR
     E --> F["24 physical reporting tables"]
     F --> G["27 dashboard reporting groups"]
     G --> H["Historical JSON snapshots"]
-    H --> I["FastAPI · NEXUS dashboard"]
+    H --> I["FastAPI · NEXUSENA dashboard"]
     I --> J["Docker / Vercel"]
 ```
 

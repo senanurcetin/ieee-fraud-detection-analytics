@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "origin": "local builds of this repository, captured using Chromium Playwright",
+  "files": [
+    {
+      "asset": "docs/assets/web_dashboard_executive_overview.png",
+      "pixel_size": [
+        1440,
+        1000
+      ],
+      "capture_method": "Playwright Chromium capture of this repository running locally; public CDN libraries served from the same npm packages; no editing or overlays",
+      "date": "2026-12-30",
+      "dataset_note": "Historical governed reporting snapshot, not a live transaction stream",
+      "sha256": "49c01f529f8f730898fed92a80e40f2e9ed761624ee23384bcc52a386d1d31d7",
+      "source": "local build of the NEXUSENA rebrand branch"
+    },
+    {
+      "asset": "docs/assets/web_dashboard_customer_risk.png",
+      "pixel_size": [
+        1440,
+        1000
+      ],
+      "capture_method": "Playwright Chromium capture of this repository running locally; public CDN libraries served from the same npm packages; no editing or overlays",
+      "date": "2026-12-30",
+      "dataset_note": "Historical governed reporting snapshot, not a live transaction stream",
+      "sha256": "8f2e633bf827fa9eec94d586796dd02da15eb9651335968e5e8f1d50f6dfcd7a",
+      "source": "local build of the NEXUSENA rebrand branch"
+    },
+    {
+      "asset": "docs/assets/web_dashboard_model_threshold.png",
+      "pixel_size": [
+        1440,
+        1000
+      ],
+      "capture_method": "Playwright Chromium capture of this repository running locally; public CDN libraries served from the same npm packages; no editing or overlays",
+      "date": "2026-12-30",
+      "dataset_note": "Historical governed reporting snapshot, not a live transaction stream",
+      "sha256": "f89cb60b648a6a42f99314e0eb17d42efab70a3a820e91a21805215949213738",
+      "source": "local build of the NEXUSENA rebrand branch"
+    },
+    {
+      "asset": "docs/assets/web_dashboard_masked_proxy.png",
+      "pixel_size": [
+        1440,
+        1000
+      ],
+      "capture_method": "Playwright Chromium capture of this repository running locally; public CDN libraries served from the same npm packages; no editing or overlays",
+      "date": "2026-12-30",
+      "dataset_note": "Historical governed reporting snapshot, not a live transaction stream",
+      "sha256": "4d6e440213c7d411c8a6dfaf5ee05f8607af0bef4e4d77233a41ab8eac0dc22d",
+      "source": "local build of the NEXUSENA rebrand branch"
+    },
+    {
+      "asset": "docs/assets/web_dashboard_mobile_overview.png",
+      "pixel_size": [
+        375,
+        900
+      ],
+      "capture_method": "Playwright Chromium capture of this repository running locally; public CDN libraries served from the same npm packages; no editing or overlays",
+      "date": "2026-12-30",
+      "dataset_note": "Historical governed reporting snapshot, not a live transaction stream",
+      "sha256": "891ab71fc6b93020ea7498d1b602be51ee08ec25fa22329ce92addef1edd768b",
+      "source": "local build of the NEXUSENA rebrand branch"
+    }
+  ]
+}

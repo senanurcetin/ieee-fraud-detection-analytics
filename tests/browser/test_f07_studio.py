@@ -1,4 +1,4 @@
-"""Opt-in real Chromium acceptance for the NEXUS Decision Studio route.
+"""Opt-in real Chromium acceptance for the NEXUSENA Decision Studio route.
 
 Requires a real local FastAPI instance serving committed historical snapshots.
 Not run in normal unit CI; browser workflow provisions Playwright explicitly.
@@ -67,8 +67,8 @@ class HistoricalDecisionStudioBrowserTest(unittest.TestCase):
             "() => document.querySelector('#backend-pill')?.dataset.state === 'connected'",
             timeout=30000,
         )
-        self.assertTrue(page.locator("#nexus-evidence-context").is_visible())
-        self.assertIn("Historical", page.locator("#nexus-evidence-context").inner_text())
+        self.assertTrue(page.locator("#nexusena-evidence-context").is_visible())
+        self.assertIn("Historical", page.locator("#nexusena-evidence-context").inner_text())
         link = page.get_by_role("link", name="Open historical Risk Decision Studio")
         self.assertEqual(link.get_attribute("href"), "/studio?view=overview")
         self.assertEqual(errors, [])

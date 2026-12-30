@@ -710,7 +710,7 @@ MODEL_REPRODUCIBILITY: list[dict[str, str]] = [
 ]
 
 app = FastAPI(
-    title="NEXUS Historical Fraud Analytics",
+    title="NEXUSENA Historical Fraud Analytics",
     description="Historical fraud reporting and separately versioned retrospective model research.",
     version="1.0.0",
 )

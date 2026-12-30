@@ -16,7 +16,7 @@ flowchart LR
     G --> H["dbt reporting layer"]
     H --> S["Verified historical JSON snapshot"]
     S --> I["FastAPI analytics API"]
-    I --> J["Nine-page NEXUS dashboard"]
+    I --> J["Nine-page NEXUSENA dashboard"]
 ```
 
 ## BigQuery Datasets

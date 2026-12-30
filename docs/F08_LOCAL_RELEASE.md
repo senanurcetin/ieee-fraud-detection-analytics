@@ -17,7 +17,7 @@ docker compose up -d
 python -m scripts.verify_snapshot_release --base-url http://127.0.0.1:8000
 ```
 
-Visit [the local NEXUS fraud dashboard](http://127.0.0.1:8000/) and its
+Visit [the local NEXUSENA fraud dashboard](http://127.0.0.1:8000/) and its
 `/api/evidence-status`. A correctly presented historical snapshot produces
 `PASS_HISTORICAL_OFFLINE_DEMO`; the report explicitly sets all
 `live_data_verified`, `production_deployed`, `bigquery_parity_verified`
@@ -37,7 +37,7 @@ server. The private instance-attribution reader is standard-library only.
 
 Security defaults:
 
-- Rootless container user `nexus`.
+- Rootless container user `nexusena`.
 - Port 8000 is bound **only to 127.0.0.1** on the host.
 - Read-only root filesystem with a small temporary filesystem.
 - All Linux capabilities dropped; `no-new-privileges` applied.

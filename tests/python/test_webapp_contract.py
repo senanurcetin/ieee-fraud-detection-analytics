@@ -345,7 +345,7 @@ def test_model_registry_uses_compact_metadata_layout() -> None:
     )[0]
 
     assert ".registry-grid" in html
-    styles = (REPO_ROOT / "webapp" / "static" / "nexus-design.css").read_text(encoding="utf-8")
+    styles = (REPO_ROOT / "webapp" / "static" / "nexusena-design.css").read_text(encoding="utf-8")
     assert "overflow-wrap:anywhere" in (html + styles).replace(" ", "")
     assert "function registryMetric(" in html
     assert "registryMetric('Model version', registry.model_version" in registry_section

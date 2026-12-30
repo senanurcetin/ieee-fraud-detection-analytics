@@ -19,7 +19,7 @@ PUBLIC_ENTRYPOINTS = [
     ROOT / "docs/RELEASE_STATUS.md",
     ROOT / "docs/architecture.md",
     ROOT / "docs/DEVELOPMENT_PLAN.md",
-    ROOT / "docs/archive/nexus_fraud_release_readiness_2026-10-14.md",
+    ROOT / "docs/archive/nexusena_fraud_release_readiness_2026-10-14.md",
     ROOT / "docs/archive/bigquery_source_revalidation_2026-10-14.md",
     ROOT / "docs/archive/KAGGLE_TEMPORAL_CALIBRATION_EVIDENCE_2026-10-17.md",
 ]

@@ -1,4 +1,4 @@
-# F07 — NEXUS evidence provenance rail
+# F07 — NEXUSENA evidence provenance rail
 
 > Current scope: full-source F03/F04 research has measured canonical results; model promotion and BigQuery parity remain separate. The 19 October release passed exact-SHA/HTTPS and container checks. Playwright is disabled at the owner's request. Use [release status](RELEASE_STATUS.md) for the current gates.
 

@@ -1,4 +1,4 @@
-"""Capture genuine rendered NEXUS pages through native Chromium CDP, without Playwright.
+"""Capture genuine rendered NEXUSENA pages through native Chromium CDP, without Playwright.
 
 Requires an installed Chromium browser and the optional websocket-client package.
 Uses an isolated temporary profile and loopback debugging. Screenshots retain the
@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-OFFICIAL_MARK_SHA256 = "62b6f2a3b306b4c969098f92dfb578ef7ca20373b202872782c70ec8e1dd1dbe"
+OFFICIAL_MARK_SHA256 = "dee79f9dc80fc41333eba8066dab07dfae54cc97c289e3b48bda812647b6ce77"
 
 
 def read_json(url: str) -> Any:
@@ -92,7 +92,7 @@ def capture(
         free_socket.bind(("127.0.0.1", 0))
         debug_port = free_socket.getsockname()[1]
     # No existing personal browser profile or user tabs are opened or controlled.
-    with tempfile.TemporaryDirectory(prefix="nexus-cdp-", ignore_cleanup_errors=True) as profile:
+    with tempfile.TemporaryDirectory(prefix="nexusena-cdp-", ignore_cleanup_errors=True) as profile:
         process = subprocess.Popen(
             [str(browser), "--headless=new", "--disable-gpu", "--no-first-run", "--no-default-browser-check",
              "--hide-scrollbars", f"--user-data-dir={profile}", f"--remote-debugging-port={debug_port}",
@@ -118,12 +118,12 @@ def capture(
             client.call("Runtime.enable")
             captures = []
             for name, route, width, height, mobile in [
-                (f"nexus_dashboard_desktop_{stamp}.png", "/", 1440, 1000, False),
-                (f"nexus_dashboard_mobile_{stamp}.png", "/", 390, 844, True),
-                (f"nexus_studio_desktop_{stamp}.png", "/studio?view=overview", 1440, 1000, False),
-                (f"nexus_studio_mobile_{stamp}.png", "/studio?view=overview", 390, 844, True),
-                (f"nexus_research_desktop_{stamp}.png", "/research", 1440, 1000, False),
-                (f"nexus_research_mobile_{stamp}.png", "/research", 390, 844, True),
+                (f"nexusena_dashboard_desktop_{stamp}.png", "/", 1440, 1000, False),
+                (f"nexusena_dashboard_mobile_{stamp}.png", "/", 390, 844, True),
+                (f"nexusena_studio_desktop_{stamp}.png", "/studio?view=overview", 1440, 1000, False),
+                (f"nexusena_studio_mobile_{stamp}.png", "/studio?view=overview", 390, 844, True),
+                (f"nexusena_research_desktop_{stamp}.png", "/research", 1440, 1000, False),
+                (f"nexusena_research_mobile_{stamp}.png", "/research", 390, 844, True),
             ]:
                 client.exceptions.clear()
                 client.call("Emulation.setDeviceMetricsOverride", {
@@ -188,7 +188,7 @@ def capture(
                 })
             logo_bytes = urllib.request.urlopen(base_url + "/static/seo/favicon.svg", timeout=20).read()
             if hashlib.sha256(logo_bytes).hexdigest() != OFFICIAL_MARK_SHA256:
-                raise AssertionError("Served logo differs from approved NEXUS X")
+                raise AssertionError("Served logo differs from approved NEXUSENA X")
             return {
                 "captured_at_utc": dt.datetime.now(dt.UTC).isoformat(),
                 "client_date": capture_date, "browser": version,

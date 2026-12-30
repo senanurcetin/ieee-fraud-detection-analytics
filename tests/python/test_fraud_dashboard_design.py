@@ -8,12 +8,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-class NexusFraudDesignTests(unittest.TestCase):
+class NexusenaFraudDesignTests(unittest.TestCase):
     def test_real_report_loads_portfolio_brand_without_losing_bi_controls(self):
         html = (ROOT / "webapp/static/index.html").read_text(encoding="utf-8")
-        self.assertIn('href="/static/nexus-design.css"', html)
-        self.assertIn("NEXUS / RISK INTELLIGENCE", html)
-        self.assertIn("NEXUS / FINANCIAL ANALYTICS", html)
+        self.assertIn('href="/static/nexusena-design.css"', html)
+        self.assertIn("NEXUSENA / RISK INTELLIGENCE", html)
+        self.assertIn("NEXUSENA / FINANCIAL ANALYTICS", html)
         self.assertIn("Executive Fraud Overview", html)
         self.assertIn('rel="icon" type="image/svg+xml" href="/static/seo/favicon.svg"', html)
         icon = (ROOT / "webapp/static/seo/favicon.svg").read_text(encoding="utf-8")
@@ -38,8 +38,8 @@ class NexusFraudDesignTests(unittest.TestCase):
         self.assertIn("Model Performance Analysis", html)
         self.assertIn('id="page-nav"', html)
 
-    def test_design_preserves_light_readable_analytics_canvas_and_dark_nexus_nav(self):
-        css = (ROOT / "webapp/static/nexus-design.css").read_text(encoding="utf-8")
+    def test_design_preserves_light_readable_analytics_canvas_and_dark_nexusena_nav(self):
+        css = (ROOT / "webapp/static/nexusena-design.css").read_text(encoding="utf-8")
         self.assertIn("#071829", css)
         self.assertIn("#4ea8ff", css)
         self.assertIn(".report-canvas", css)
@@ -58,7 +58,7 @@ class NexusFraudDesignTests(unittest.TestCase):
         self.assertIn("body.light .pill.live", css)
         self.assertIn(".state.state-loading", css)
         self.assertIn(".state.state-error", css)
-        self.assertIn(".nexus-retry-data[hidden]", css)
+        self.assertIn(".nexusena-retry-data[hidden]", css)
 
 
 if __name__ == "__main__":

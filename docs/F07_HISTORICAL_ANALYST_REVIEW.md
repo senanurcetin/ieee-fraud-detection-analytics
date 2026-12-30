@@ -1,6 +1,6 @@
 # F07 — Read-only historical analyst review workspace
 
-The separate NEXUS Decision Studio's Governance tab now includes a
+The separate NEXUSENA Decision Studio's Governance tab now includes a
 **bounded historical sample** of masked IEEE-CIS transactions for explanatory
 analyst navigation. It is not a ticketing system, an anti-fraud alert engine,
 a banking case management product or an automated payment decision workflow.

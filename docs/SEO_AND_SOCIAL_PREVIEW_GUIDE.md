@@ -4,7 +4,7 @@ Public pages have route-specific canonical, title, description, Open Graph/Twitt
 
 | Public URL | Social JPEG | Verified source PNG | Source SHA-256 | File size |
 | --- | --- | --- | --- | ---: |
-| https://fraud-project-web.vercel.app/ | /static/seo/fraud-social.jpg | docs/assets/web_dashboard_executive_overview.png | 6a91f96c3252c6774bec05b8cf27862ccd3b81bf7822fa6c6c4c2596bec2f1a4 | 90494 B |
+| https://fraud-project-web.vercel.app/ | /static/seo/fraud-social.jpg | docs/assets/web_dashboard_executive_overview.png | 49c01f529f8f730898fed92a80e40f2e9ed761624ee23384bcc52a386d1d31d7 | 116803 B |
 
 ## Interpretation and maintenance
 

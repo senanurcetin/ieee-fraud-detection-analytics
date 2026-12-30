@@ -36,7 +36,7 @@ def dashboard() -> dict:
 
 
 def html() -> str:
-    return "<html><body><h1>NEXUS</h1><p id='nexus-evidence-context'></p></body></html>"
+    return "<html><body><h1>NEXUSENA</h1><p id='nexusena-evidence-context'></p></body></html>"
 
 
 def test_demo_smoke_accepts_only_explicitly_historical_complete_contract() -> None:
@@ -69,7 +69,7 @@ def test_demo_smoke_rejects_mismatched_or_missing_snapshots() -> None:
     data = dashboard()
     data["meta"]["fraud_transactions"] = 0
     assert smoke.verify_payloads(evidence(), data, html())["result"] == "FAIL_RELEASE_SMOKE"
-    assert smoke.verify_payloads(evidence(), dashboard(), "<html>NEXUS</html>")["result"] == "FAIL_RELEASE_SMOKE"
+    assert smoke.verify_payloads(evidence(), dashboard(), "<html>NEXUSENA</html>")["result"] == "FAIL_RELEASE_SMOKE"
 
 
 def test_actual_committed_historical_snapshot_matches_offline_contract() -> None:

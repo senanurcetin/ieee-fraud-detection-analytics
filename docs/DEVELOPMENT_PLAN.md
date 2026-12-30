@@ -15,7 +15,7 @@ There is **no monetization, subscription, payment integration or commercial laun
 | Stage | Work | Acceptance |
 |---|---|---|
 | Reconstruct | Inspect main, previous handoff, workflows and current data contracts | Preserve source dates, model limitations and uncommitted work |
-| Brand | Compare approved Drive logo with tracked SVG and follow NEXUS palette | Exact SVG hash match; locally served official logo only |
+| Brand | Compare approved Drive logo with tracked SVG and follow NEXUSENA palette | Exact SVG hash match; locally served official logo only |
 | Backend | Make health checks network-free; validate and recover snapshot cache | Tests for unavailable/malformed/replaced snapshots and zero cloud calls |
 | Private explanations | Close SQLite writers/readers before atomic artifact rotation | Round-trip, failure and retained-handle lifecycle regressions |
 | Research | Make CSV import transactional and validate join keys | Failed validation preserves previous research tables; duplicate/null/orphan identities rejected |

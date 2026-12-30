@@ -4,7 +4,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: nexus-fraud-historical:local
+    image: nexusena-fraud-historical:local
     ports:
       - "127.0.0.1:8000:8000"
     environment:

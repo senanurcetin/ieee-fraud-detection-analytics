@@ -51,4 +51,4 @@ def test_browser_regressions_cover_review_and_responsive_source() -> None:
     assert '"aria-pressed"' in file
     assert '"width": 375' in file
     assert "Uncalibrated model score" in file
-    assert "#nexus-evidence-context" in file
+    assert "#nexusena-evidence-context" in file

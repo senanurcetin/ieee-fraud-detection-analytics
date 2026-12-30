@@ -39,8 +39,8 @@ def verify_payloads(evidence: dict, dashboard: dict, html: str) -> dict:
         errors.append("No validated live model serving evidence is available")
     if "uncalibrated" not in evidence.get("model_output_contract", ""):
         errors.append("Current model-score calibration disclaimer absent")
-    if "nexus-evidence-context" not in html or "NEXUS" not in html:
-        errors.append("NEXUS historical provenance rail is missing from the served HTML")
+    if "nexusena-evidence-context" not in html or "NEXUSENA" not in html:
+        errors.append("NEXUSENA historical provenance rail is missing from the served HTML")
     return {
         "result": "PASS_HISTORICAL_OFFLINE_DEMO" if not errors else "FAIL_RELEASE_SMOKE",
         "model_promoted": False,
